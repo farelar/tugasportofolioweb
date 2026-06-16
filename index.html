@@ -15,6 +15,22 @@
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
         <link href="css/style.css" rel="stylesheet">
+        <style>
+            .mobile-profile-img {
+                width: 150px;
+                height: 150px;
+                border-radius: 50%;
+                margin: 1rem auto;
+                display: block;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            }
+            
+            @media (max-width: 991px) {
+                .subheading {
+                    font-size: 1.2rem !important;
+                }
+            }
+        </style>
     </head>
     <body id="page-top">
         <!-- Navigation-->
@@ -26,25 +42,28 @@
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link link-aktif" href="index.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
-                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="interests.html">Interests</a></li>
-                    <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+                    <li class="nav-item"><a class="nav-link link-aktif" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html">Pengalaman</a></li>
+                    <li class="nav-item"><a class="nav-link" href="education.html">Pendidikan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Keahlian</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">kontak</a></li>
                 </ul>
             </div>
         </nav>
-        <!-- Page Content-->
         <div class="container-fluid p-0">
-            <!-- Home/Welcome Section-->
             <section class="resume-section" id="about">
                 <div class="resume-section-content">
+                    <div class="d-block d-lg-none text-center mb-4">
+                        <img src="assets/img/portraitsquare.jpeg" alt="Farel Ar Rizieq" class="mobile-profile-img">
+                    </div>
                     <h1 class="mb-0">
                         Farel Ar
                         <span class="text-primary">Rizieq</span>
                     </h1>
-                    <div class="subheading mb-5">
+                    <div class="subheading mb-3">
+                        Junior Web Developer · Mahasiswa Institut Widya Pratama
+                    </div>
+                    <div class="subheading mb-3">
                         Coprayan No. A8, Kabupaten Pekalongan, Jawa Tengah 51152 +62 856-4171-4601·
                         <a href="mailto:name@email.com">arriziqfarel@email.com</a>
                     </div>
@@ -61,9 +80,15 @@
                 </div>
             </section>
         </div>
-        <!-- Bootstrap core JS-->
+        <!-- Footer -->
+        <footer class="bg-dark text-white py-3 mt-5">
+            <div class="container">
+                <div class="text-center">
+                    <p class="mb-0">&copy; 2026 Farel Ar Rizieq - 25.230.0030</p>
+                </div>
+            </div>
+        </footer>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
     </body>
 </html>

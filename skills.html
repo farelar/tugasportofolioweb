@@ -12,7 +12,41 @@
         <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
         <link href="css/styles.css" rel="stylesheet" />
         <link href="css/style.css" rel="stylesheet">
+        <style>
+            .dev-icons .list-inline-item {
+                font-size: 3rem;
+                display: inline-block;
+                transition: transform 0.2s ease, color 0.2s ease;
+                cursor: pointer;
+                color: #6c757d; 
+            }
+            
+            .dev-icons .list-inline-item:hover,
+            .dev-icons .list-inline-item:active {
+                transform: scale(1.1); 
+            }
 
+            .custom-compact-section {
+                min-height: auto !important; 
+                padding-top: 3rem !important;
+                padding-bottom: 3rem !important;
+            }
+
+            
+
+            .icon-html:hover, .icon-html:active { color: #E34F26; }
+            .icon-css:hover, .icon-css:active { color: #1572B6; }
+            .icon-js:hover, .icon-js:active { color: #F7DF1E; }
+            .icon-react:hover, .icon-react:active { color: #61DAFB; }
+            .icon-laravel:hover, .icon-laravel:active { color: #FF2D20; }
+            .icon-bootstrap:hover, .icon-bootstrap:active { color: #7952B3; }
+            .icon-tailwind:hover, .icon-tailwind:active { color: #38BDF8; } /* Biru Tailwind */
+            .icon-php:hover, .icon-php:active { color: #777BB4; }
+            .icon-npm:hover, .icon-npm:active { color: #CB3837; }
+
+            .icon-tailwind svg { fill: #6c757d; transition: fill 0.2s ease; vertical-align: middle; }
+            .icon-tailwind:hover svg, .icon-tailwind:active svg { fill: #38BDF8; }
+        </style>
     </head>
     <body id="page-top">
         <!-- Navigation-->
@@ -24,37 +58,71 @@
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="index.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
-                    <li class="nav-item"><a class="nav-link link-aktif" href="skills.html">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="interests.html">Interests</a></li>
-                    <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html">Pengalaman</a></li>
+                    <li class="nav-item"><a class="nav-link" href="education.html">Pendidikan</a></li>
+                    <li class="nav-item"><a class="nav-link link-aktif" href="skills.html">Keahlian</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">kontak</a></li>
                 </ul>
             </div>
         </nav>
-        <!-- Page Content-->
         <div class="container-fluid p-0">
             <!-- Skills-->
-            <section class="resume-section" id="skills">
+            <section class="resume-section custom-compact-section" id="skills">
                 <div class="resume-section-content">
                     <h2 class="mb-5">Skills</h2>
-                    <div class="subheading mb-3">Programming Languages & Tools</div>
+                    <div class="subheading mb-3">Bahasa Pemrograman dan Framework</div>
                     <ul class="list-inline dev-icons">
-                        <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-angular"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-react"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-node-js"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-sass"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-less"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-wordpress"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-gulp"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-grunt"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-npm"></i></li>
+                        <li class="list-inline-item icon-html"><i class="fab fa-html5"></i></li>
+                        <li class="list-inline-item icon-css"><i class="fab fa-css3-alt"></i></li>
+                        <li class="list-inline-item icon-js"><i class="fab fa-js-square"></i></li>
+                        <li class="list-inline-item icon-react"><i class="fab fa-react"></i></li>
+                        <li class="list-inline-item icon-laravel"><i class="fab fa-laravel"></i></li>
+                        <li class="list-inline-item icon-bootstrap"><i class="fab fa-bootstrap"></i></li>
+                        
+                        
+                        <li class="list-inline-item icon-php"><i class="fab fa-php"></i></li>
+                        <li class="list-inline-item icon-npm"><i class="fab fa-npm"></i></li>
                     </ul>
-                    <div class="subheading mb-3">Workflow</div>
+
+                    <div class="mt-5 pt-4">
+                        <h3 class="mb-4">Tentang Keahlian Saya</h3>
+                        <p>Saya adalah Web Developer dengan pengalaman solid dalam mengembangkan aplikasi web modern dan responsif. Spesialisasi saya mencakup pengembangan frontend menggunakan React dan vanilla JavaScript, serta backend dengan PHP dan Laravel framework.</p>
+
+                        <h4 class="mt-4 mb-3">Frontend Development</h4>
+                        <p>Mahir dalam menciptakan antarmuka pengguna yang intuitif dan menarik menggunakan HTML5, CSS3, dan JavaScript modern. Saya memiliki keahlian khusus dalam React untuk membuat Single Page Applications (SPA) yang performant dan scalable. Saya juga terbiasa menggunakan Bootstrap dan Tailwind CSS untuk styling yang cepat dan efisien.</p>
+
+                        <h4 class="mt-4 mb-3">Backend Development</h4>
+                        <p>Pengalaman dalam PHP native dan Laravel framework untuk membangun API RESTful, sistem manajemen database, dan server-side logic yang robust. Saya memahami konsep MVC, routing, middleware, dan database relationships untuk membangun aplikasi yang terstruktur dengan baik.</p>
+
+                        <h4 class="mt-4 mb-3">Tools & Workflow</h4>
+                        <p>Berpengalaman menggunakan NPM untuk package management, Git untuk version control, dan berbagai development tools modern. Saya menerapkan metodologi Agile, responsive design, dan best practices dalam development workflow untuk menghasilkan kode yang clean dan maintainable.</p>
+
+                        <h4 class="mt-4 mb-3">Keahlian Tambahan</h4>
+                        <ul class="fa-ul mb-0">
+                            <li>
+                                <span class="fa-li"><i class="fas fa-check"></i></span>
+                                Mobile-First, Responsive Design
+                            </li>
+                            <li>
+                                <span class="fa-li"><i class="fas fa-check"></i></span>
+                                Cross Browser Testing & Debugging
+                            </li>
+                            <li>
+                                <span class="fa-li"><i class="fas fa-check"></i></span>
+                                Cross Functional Teams & Communication
+                            </li>
+                            <li>
+                                <span class="fa-li"><i class="fas fa-check"></i></span>
+                                Agile Development & Scrum
+                            </li>
+                            <li>
+                                <span class="fa-li"><i class="fas fa-check"></i></span>
+                                UI/UX Design Implementation
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- <div class="subheading mb-3">Workflow</div>
                     <ul class="fa-ul mb-0">
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
@@ -73,12 +141,65 @@
                             Agile Development & Scrum
                         </li>
                     </ul>
+                </div> -->
+            </section>
+             <section class="resume-section custom-compact-section" id="projects">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Proyek Saya</h2>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card shadow-sm">
+                                <a href="assets/img/nirmala (1).png" target="_blank">
+                                    <img src="assets/img/nirmala (1).png" class="card-img-top" alt="Nirmala" style="height: 200px; object-fit: cover; object-position: center;">
+                                </a>
+                                <div class="card-body">
+                                    <h5 class="card-title">Website Pre-Order Hijab</h5>
+                                    <p class="card-text">Website manajemen pre-order admin dan user untuk pre-order hijab</p>
+                                    <span>2025</span>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card shadow-sm">
+                                <a href="assets/img/rsfdms.png" target="_blank">
+                                    <img src="assets/img/rsfdms.png" class="card-img-top" alt="RSF DMS" style="height: 200px; object-fit: cover; object-position: center;">
+                                </a>
+                                <div class="card-body">
+                                    <h5 class="card-title">Data Management System</h5>
+                                    <p class="card-text">Website untuk menginput dan memfilter data pelanggan</p>
+                                    <span>2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+
+                            <div class="card shadow-sm">
+                                <a href="assets/img/siperum (1).png" target="_blank">
+                                    <img src="assets/img/siperum (1).png" class="card-img-top" alt="SIPERUM" style="height: 200px; object-fit: cover; object-position: center;">
+                                </a>
+
+                                <div class="card-body">
+                                    <h5 class="card-title">Website SIPERUM</h5>
+                                    <p class="card-text">Website sistem pendaftaran rekomendasi site plan perumahan pemalang</p>
+                                    <span>2025</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
                 </div>
             </section>
         </div>
-        <!-- Bootstrap core JS-->
+        <!-- Footer -->
+        <footer class="bg-dark text-white py-3 mt-5">
+            <div class="container">
+                <div class="text-center">
+                    <p class="mb-0">&copy; 2026 Farel Ar Rizieq - 25.230.0030</p>
+                </div>
+            </div>
+        </footer>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
     </body>
 </html>
